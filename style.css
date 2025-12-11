@@ -1,0 +1,135 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #bbae93;
+  box-sizing: border-box;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(
+    rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)
+  ), url(herobg);
+  background-color: #f5f5f5;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #f5f5f5;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: #f5f5f5;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.cta {
+  padding: 15px 30px;
+  font-size: 1rem;
+  background-color: #c05e51;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.features {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+}
+
+.feature input[type="checkbox"] {
+  display: none;
+}
+
+.feature {
+  background: #eadab8;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.feature-card {
+  display: block;
+  padding: 20px;
+  font-weight: 600;
+  background-color: #eadab8;
+  cursor: pointer;
+  transition: background 0.3s;
+  color: #c05e51;
+}
+
+.feature-card:hover {
+  background-color: #f0e5cd;
+  transform: translateY(-5px);
+}
+
+.feature-details {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+  padding: 0 20px;
+}
+
+.feature input[type="checkbox"]:checked ~ .feature-details {
+  max-height: 200px;
+  padding: 20px;
+}
+
+.feature-details:target {
+  display: flex;
+}
+
+.feature-details p {
+  margin: 0;
+  color: #333;
+  line-height: 1.5;
+}
+
+.visual img {
+  width: 100%;
+  max-width: 800px;
+  display: block;
+  margin: 0 auto;
+}
+
+.info {
+  padding: 50px 20px;
+  color: #733831;
+}
+
+.cta-final {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: #fff;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .features {
+    flex-direction: column;
+  }
+  .feature-card {
+    margin: 10px 0;
+  }
+}
